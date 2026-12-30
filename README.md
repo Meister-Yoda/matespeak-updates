@@ -3,8 +3,12 @@
 Sprachclient für Windows, der sich mit TeamSpeak-Servern verbindet. Hier liegen die fertigen Versionen, der Quellcode ist nicht öffentlich.
 
 ## Installieren
-1. Unter [Releases](../../releases/latest) die `MateSpeak.exe` herunterladen.
-2. In einen eigenen Ordner legen, in dem du schreiben darfst, und starten.
+1. Unter [Releases](../../releases/latest) die `MateSpeak-Setup.exe` herunterladen und starten.
+2. Auf **Installieren** klicken. Adminrechte braucht es nicht, du findest MateSpeak danach im Startmenü.
+
+Ohne Installation geht es auch: Lege die `MateSpeak.exe` in einen eigenen Ordner, in dem du schreiben darfst.
+
+Entfernen kannst du MateSpeak in Windows unter **Installierte Apps**.
 
 Windows kann beim ersten Start vor einer unbekannten App warnen, weil die Datei kein gekauftes Zertifikat hat.
 
